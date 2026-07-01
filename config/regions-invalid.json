@@ -1,0 +1,9 @@
+{
+  "default": {
+    "population": 10000,
+    "initial_infections": 5
+  },
+  "regions": {
+    "north": { "detection_probability": 1.5 }
+  }
+}

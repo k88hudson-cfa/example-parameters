@@ -1,0 +1,11 @@
+[package]
+name = "example-parameters"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ixa = "2.0.0"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.150"
+strum = { version = "0.28", features = ["derive"] }

@@ -1,0 +1,15 @@
+{
+  "default": {
+    "population": 10000,
+    "initial_infections": 5,
+    "infection_rate": 0.5,
+    "infectious_period": 3.0,
+    "detection_probability": 0.5,
+    "seed": 0,
+    "max_time": 100.0
+  },
+  "regions": {
+    "north": { "infection_rate": 1.2, "population": 5000 },
+    "south": { "detection_probability": 0.9, "initial_infections": 1 }
+  }
+}
