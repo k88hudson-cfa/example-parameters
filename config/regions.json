@@ -9,7 +9,14 @@
     "max_time": 100.0
   },
   "regions": {
-    "north": { "infection_rate": 1.2, "population": 5000 },
-    "south": { "detection_probability": 0.9, "initial_infections": 1 }
+    "north": {
+      "infection_rate": 1.2,
+      "population": 5000
+    },
+    "south": {
+      "detection_probability": 0.9,
+      "initial_infections": 1
+    },
+    "west": {}
   }
 }

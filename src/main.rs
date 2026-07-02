@@ -19,7 +19,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             .map(|c| c.params)
             .unwrap_or_else(|| PathBuf::from("config/regions.json"));
         context.load_regions(&path)?;
-        model::run(context);
+        model::run(context)?;
         Ok(())
     })?;
     Ok(())
